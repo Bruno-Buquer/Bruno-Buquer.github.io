@@ -2,10 +2,11 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projetos | Bruno Buquer</title>
-    <link rel="stylesheet" href="/site-pessoal/assets/css/projetos.css">
-    <script src="/site-pessoal/assets/js/script.js" defer></script>
-    <script src="/site-pessoal/assets/js/projetos.js" defer></script>
+    <link rel="stylesheet" href="assets/css/projetos.css">
+    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/projetos.js" defer></script>
 </head>
 <body>
 
@@ -13,7 +14,7 @@
         <nav>
             <ul>
                 <li><a href="../index.html">INÍCIO</a></li>
-                <li><a href="/site-pessoal/material.html">MATERIAL</a></li>
+                <li><a href="material.html">MATERIAL</a></li>
                 <li><a href="#">PROJETOS</a></li>
                 <li><a href="../index.html#contato">CONTATO</a></li>
             </ul>
@@ -26,40 +27,115 @@
             <p>Aqui estão alguns dos projetos que desenvolvi ao longo da minha jornada.</p>
         </div>
 
+        <!-- Projetos em destaque -->
+        <section>
+            <div class="header-projeto">
+                <h2 class="titulo-projeto">Matemática Mais Mais</h2>
+                <p>Projeto de aprofundamento e pesquisa em Matemática aplicada.</p>
+            </div>
+
+            <div class="container-cards">
+                <article class="card-conteudo card-destaque" tabindex="0" role="button" aria-haspopup="dialog">
+                    <img src="assets/imagens/fractalis.webp" width="1200" height="675" alt="Fractal de Newton do polinômio z elevado a 6 menos 1">
+                    <div>
+                        <h3>Fractalis</h3>
+                        <p>O Fractalis é um programa de computador desenvolvido como parte do projeto de extensão Matemática++. Possuindo como principal objetivo a aplicação o Método de Newton, utilizado para aproximar raízes de uma função no plano complexo, a fim de gerar e visualizar fractais dos mais diversos tipos de forma interativa e performática.</p>
+                        <dl class="destaque-dados">
+                            <div><dt>Entrada</dt><dd>Polinômio digitado ou exemplo pronto</dd></div>
+                            <div><dt>Ajustes</dt><dd>Resolução, iterações, passo e tolerância</dd></div>
+                            <div><dt>Cores</dt><dd>Paleta automática ou Home Blue, com brilho por velocidade de convergência</dd></div>
+                            <div><dt>Arquitetura</dt><dd>Cálculo vetorizado em NumPy e API em Flask</dd></div>
+                            <div><dt>Distribuição</dt><dd>Executável para Windows (.exe)</dd></div>
+                        </dl>
+                        <div class="detalhes" hidden>
+                            <p>O usuário escolhe o polinômio (ou um exemplo pronto), a resolução, o número de iterações, o passo, a tolerância e a paleta de cores. Há também a opção de brilho conforme a velocidade de convergência.</p>
+                            <p>O cálculo é vetorizado com NumPy, a interface web conversa com uma API em Flask e o programa é empacotado como executável para Windows com PyInstaller.</p>
+                        </div>
+                        <ul>
+                            <li>Python</li>
+                            <li>NumPy</li>
+                            <li>SymPy</li>
+                            <li>Pillow</li>
+                            <li>Flask</li>
+                            <li>JavaScript</li>
+                            <li>PyInstaller</li>
+                        </ul>
+                        <a class="link-projeto" href="https://github.com/Matematica-Mais-Mais/Fractalis" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
         <!-- Trabalhos do Cefet -->
         <section>
             <div class="header-projeto">
                 <h2 class="titulo-projeto">Trabalhos Cefet</h2>
-                <p>Trabalhos desenvolidos durante a matéria do técnico em informática.</p>
+                <p>Trabalhos desenvolvidos durante o curso técnico em informática.</p>
             </div>
 
             <div class="container-cards">
-                <div class="card-conteudo">
-                    <h3>Lab Works</h3>
-                    <p>Trabalhos envolvendo laboratórios com práticas de API, Classes e CRUD.</p>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Batalha Pokémon</h3>
+                    <p>Monte um time com dados da PokéAPI e dispute uma batalha 6×6 direto no navegador.</p>
                     <ul>
-                        <li>PHP</li>
-                        <li>MySQL</li>
-                        <li>JS</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>PokéAPI</li>
                     </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/pokemonRevelations" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
                 </div>
-                <div class="card-conteudo">
-                    <h3>Lab Works</h3>
-                    <p>Trabalhos envolvendo laboratórios com práticas de API, Classes e CRUD.</p>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Controle de Despesas</h3>
+                    <p>Registro de receitas e despesas por categoria, com saldo atualizado e dados salvos no navegador.</p>
                     <ul>
-                        <li>PHP</li>
-                        <li>MySQL</li>
-                        <li>JS</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Web Storage</li>
                     </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/controle-de-despesas-master" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
                 </div>
-                <div class="card-conteudo">
-                    <h3>Lab Works</h3>
-                    <p>Trabalhos envolvendo laboratórios com práticas de API, Classes e CRUD.</p>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Catálogo de Filmes</h3>
+                    <p>Catálogo de filmes e séries montado dinamicamente a partir de um arquivo JSON externo.</p>
                     <ul>
-                        <li>PHP</li>
-                        <li>MySQL</li>
-                        <li>JS</li>
+                        <li>JavaScript</li>
+                        <li>Ajax</li>
+                        <li>JSON</li>
                     </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/catalogo-filmes" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                </div>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Pokédex</h3>
+                    <p>Lista de Pokémon com busca por nome e janela com descrição e tipos.</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/pokedex" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                </div>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Lab Works</h3>
+                    <p>Laboratórios de consumo de APIs, orientação a objetos com classes e um CRUD de biblioteca.</p>
+                    <ul>
+                        <li>JavaScript</li>
+                        <li>APIs</li>
+                        <li>Classes</li>
+                        <li>CRUD</li>
+                    </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/LabWorks" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                </div>
+                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
+                    <h3>Jogo da Velha</h3>
+                    <p>Partidas entre duas pessoas ou contra o computador, com detecção de vitória e empate.</p>
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/jogo-velha" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
                 </div>
             </div>
         </section>
@@ -71,6 +147,7 @@
             <button type="button" class="modal-fechar" aria-label="Fechar detalhes do projeto">&times;</button>
             <h3 id="modal-projeto-titulo" class="modal-titulo"></h3>
             <p class="modal-descricao"></p>
+            <div class="modal-detalhes"></div>
             <p class="modal-rotulo-tecnologias">Tecnologias</p>
             <ul class="modal-tecnologias" aria-label="Tecnologias do projeto"></ul>
         </div>

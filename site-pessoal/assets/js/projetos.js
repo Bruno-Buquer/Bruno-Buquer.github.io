@@ -5,6 +5,7 @@
     const dialog = overlay.querySelector('.modal-dialog');
     const titulo = overlay.querySelector('.modal-titulo');
     const descricao = overlay.querySelector('.modal-descricao');
+    const detalhes = overlay.querySelector('.modal-detalhes');
     const tecnologias = overlay.querySelector('.modal-tecnologias');
     const btnFechar = overlay.querySelector('.modal-fechar');
 
@@ -18,6 +19,10 @@
         titulo.textContent = h3 ? h3.textContent.trim() : '';
         descricao.textContent = p ? p.textContent.trim() : '';
 
+        const extra = card.querySelector('.detalhes');
+        detalhes.innerHTML = extra ? extra.innerHTML : '';
+
+        overlay.querySelector('.modal-rotulo-tecnologias').hidden = lis.length === 0;
         tecnologias.innerHTML = '';
         lis.forEach((li) => {
             const item = document.createElement('li');
@@ -46,6 +51,7 @@
     }
 
     document.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
         const card = e.target.closest('.card-conteudo');
         if (card && overlay.contains(e.target) === false) {
             abrirModal(card);
@@ -54,6 +60,13 @@
 
         if (e.target === overlay) {
             fecharModal();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('card-conteudo')) {
+            e.preventDefault();
+            abrirModal(e.target);
         }
     });
 
