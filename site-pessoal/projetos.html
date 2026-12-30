@@ -27,7 +27,41 @@
             <p>Aqui estão alguns dos projetos que desenvolvi ao longo da minha jornada.</p>
         </div>
 
-        <!-- Projetos em destaque -->
+         <section>
+            <div class="header-projeto">
+                <h2 class="titulo-projeto">Mapão 2KXX</h2>
+                <p>Calendário para planejar o ano letivo, com dias classificados e anotações por data (em desenvolvimento).</p>
+            </div>
+
+            <div class="container-cards">
+                 <article class="card-conteudo card-destaque" tabindex="0" role="button" aria-haspopup="dialog">
+                    <img src="assets/imagens/mapao.webp" width="1200" height="675" alt="Calendário mensal do Mapão 2KXX">
+                    <div>
+                        <h3>Calendário automático</h3>
+                        <p>Este projeto é uma agenda personalizável. Anos automáticos, feriados oficiais e datas personalizadas salvos de forma automática para qualquer ano. Sendo uma ferramenta de agenda e organização.</p>
+                        <dl class="destaque-dados">
+                            <div><dt>Dias</dt><dd>Letivo, feriado, férias ou greve</dd></div>
+                            <div><dt>Anotações</dt><dd>Avisos, provas, aniversários e datas que se repetem todo ano</dd></div>
+                            <div><dt>Dados</dt><dd>Salvos no navegador, com exportação e importação</dd></div>
+                            <div><dt>Extras</dt><dd>Indicação de ano bissexto e campanha de saúde de cada mês</dd></div>
+                            <div><dt>Próximos passos</dt><dd>Login com senha, banco de dados e backend em PHP (planejado)</dd></div>
+                        </dl>
+                        <ul>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Web Storage</li>
+                            <li>Banco de dados (SQL)</li>
+                            <li>PHP</li>
+                        </ul>
+                        <a class="link-projeto" href="https://github.com/Bruno-Buquer/mapao-2KXX" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                        <a class="link-projeto" href="https://bruno-buquer.github.io/mapao-2KXX" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
         <section>
             <div class="header-projeto">
                 <h2 class="titulo-projeto">Matemática Mais Mais</h2>
@@ -39,7 +73,7 @@
                     <img src="assets/imagens/fractalis.webp" width="1200" height="675" alt="Fractal de Newton do polinômio z elevado a 6 menos 1">
                     <div>
                         <h3>Fractalis</h3>
-                        <p>O Fractalis é um programa de computador desenvolvido como parte do projeto de extensão Matemática++. Possuindo como principal objetivo a aplicação o Método de Newton, utilizado para aproximar raízes de uma função no plano complexo, a fim de gerar e visualizar fractais dos mais diversos tipos de forma interativa e performática.</p>
+                        <p>O Fractalis é um programa de computador desenvolvido como parte do projeto de extensão Matemática++. Seu principal objetivo é aplicar o Método de Newton, utilizado para aproximar raízes de uma função no plano complexo, a fim de gerar e visualizar fractais dos mais diversos tipos de forma interativa e performática.</p>
                         <dl class="destaque-dados">
                             <div><dt>Entrada</dt><dd>Polinômio digitado ou exemplo pronto</dd></div>
                             <div><dt>Ajustes</dt><dd>Resolução, iterações, passo e tolerância</dd></div>
@@ -61,6 +95,7 @@
                             <li>PyInstaller</li>
                         </ul>
                         <a class="link-projeto" href="https://github.com/Matematica-Mais-Mais/Fractalis" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                        <a class="link-projeto" href="https://github.com/Matematica-Mais-Mais/Fractalis/releases" target="_blank" rel="noopener noreferrer">Realizar Download ↗</a>
                     </div>
                 </article>
             </div>
@@ -74,9 +109,11 @@
             </div>
 
             <div class="container-cards">
+
+                <!-- Batalha Pokemon -->
                 <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
                     <h3>Batalha Pokémon</h3>
-                    <p>Monte um time com dados da PokéAPI e dispute uma batalha 6×6 direto no navegador.</p>
+                    <p>Monte um time com dados da PokéAPI e dispute uma batalha direto no navegador. Ou, use uma Pokédex com busca por nome e janela com os atributos.</p>
                     <ul>
                         <li>HTML</li>
                         <li>CSS</li>
@@ -84,7 +121,10 @@
                         <li>PokéAPI</li>
                     </ul>
                     <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/pokemonRevelations" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    <a class="link-projeto" href="https://bruno-buquer.github.io/trabalhosCefet/pokemonRevelations/" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a>
                 </div>
+
+                <!-- Controle de Despesas -->
                 <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
                     <h3>Controle de Despesas</h3>
                     <p>Registro de receitas e despesas por categoria, com saldo atualizado e dados salvos no navegador.</p>
@@ -95,7 +135,10 @@
                         <li>Web Storage</li>
                     </ul>
                     <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/controle-de-despesas-master" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    <a class="link-projeto" href="https://bruno-buquer.github.io/trabalhosCefet/controle-de-despesas-master/" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a>
                 </div>
+
+                <!-- Catálogo de Filmes -->
                 <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
                     <h3>Catálogo de Filmes</h3>
                     <p>Catálogo de filmes e séries montado dinamicamente a partir de um arquivo JSON externo.</p>
@@ -105,17 +148,10 @@
                         <li>JSON</li>
                     </ul>
                     <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/catalogo-filmes" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    <a class="link-projeto" href="https://bruno-buquer.github.io/trabalhosCefet/catalogo-filmes/" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a>
                 </div>
-                <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
-                    <h3>Pokédex</h3>
-                    <p>Lista de Pokémon com busca por nome e janela com descrição e tipos.</p>
-                    <ul>
-                        <li>HTML</li>
-                        <li>CSS</li>
-                        <li>JavaScript</li>
-                    </ul>
-                    <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/pokedex" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
-                </div>
+
+                <!-- Lab Works -->
                 <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
                     <h3>Lab Works</h3>
                     <p>Laboratórios de consumo de APIs, orientação a objetos com classes e um CRUD de biblioteca.</p>
@@ -126,7 +162,10 @@
                         <li>CRUD</li>
                     </ul>
                     <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/LabWorks" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    <!-- <a class="link-projeto" href="https://twitch.tv/alanzoka" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a> -->
                 </div>
+
+                <!-- Jogo da velha -->
                 <div class="card-conteudo" tabindex="0" role="button" aria-haspopup="dialog">
                     <h3>Jogo da Velha</h3>
                     <p>Partidas entre duas pessoas ou contra o computador, com detecção de vitória e empate.</p>
@@ -136,6 +175,7 @@
                         <li>JavaScript</li>
                     </ul>
                     <a class="link-projeto" href="https://github.com/Bruno-Buquer/trabalhosCefet/tree/main/jogo-velha" target="_blank" rel="noopener noreferrer">Ver no GitHub ↗</a>
+                    <a class="link-projeto" href="https://bruno-buquer.github.io/trabalhosCefet/jogo-velha/" target="_blank" rel="noopener noreferrer">Acessar Página ↗</a>
                 </div>
             </div>
         </section>
