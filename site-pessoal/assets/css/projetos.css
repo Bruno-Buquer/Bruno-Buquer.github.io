@@ -281,8 +281,8 @@
 
 .link-projeto {
     display: inline-block;
-    margin-right: 100%;
-    margin: 8px;
+    margin-right: 10px;
+    margin-top: 8px;
     padding: 10px 20px;
     border: 2px solid #026773;
     border-radius: 50px;
@@ -312,12 +312,4 @@
     .container-cards {
         grid-template-columns: minmax(0, 1fr);
     }
-}
-
-.card-conteudo > .link-projeto {
-    margin-top: 10px;
-}
-
-.card-conteudo > ul + .link-projeto {
-    margin-top: auto;
 }
