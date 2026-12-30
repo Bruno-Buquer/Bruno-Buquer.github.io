@@ -1,0 +1,13 @@
+@import url("./reset.css");
+@import url("./fontes/fontes.css");
+@import url("./navbar.css");
+@import url("./animations.css");
+@import url("./rodape.css");
+
+div.xablau {
+    min-height: 100vh;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
